@@ -1,0 +1,35 @@
+/* .left-sidebar {
+  transition: all 0.3s ease;
+}
+
+.left-sidebar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.left-sidebar::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+} */
+ .left-sidebar::-webkit-scrollbar {
+  width: 10px; /* Width of the scrollbar */
+}
+
+.left-sidebar::-webkit-scrollbar-track {
+  background: #f1f1f1; /* Light background for the track */
+  border-radius: 6px;
+}
+
+.left-sidebar::-webkit-scrollbar-thumb {
+  background: #333; /* Dark/black color for the scrollbar thumb */
+  border-radius: 4px;
+}
+
+.left-sidebar::-webkit-scrollbar-thumb:hover {
+  background: #555; /* Slightly lighter on hover */
+}
+
+/* For Firefox */
+.left-sidebar {
+  scrollbar-width: thin; /* Makes the scrollbar thinner */
+  scrollbar-color: #777 #f1f1f1; /* Thumb color and track color */
+}
